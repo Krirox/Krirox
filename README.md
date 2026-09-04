@@ -206,8 +206,8 @@ const krirox = {
 <br/>
 
 <!-- STREAK STATS - using demolab (official reliable host) -->
-<a href="https://github.com/Krishivag">
-  <img src="https://streak-stats.demolab.com/?user=Krishivag&theme=midnight-purple&hide_border=true&background=0d1117&stroke=6366f1&ring=c084fc&fire=ec4899&currStreakLabel=c084fc&sideLabels=8b5cf6&currStreakNum=a5b4fc&sideNums=a5b4fc&dates=6366f1" width="70%" />
+<a href="https://github.com/Krirox">
+  <img src="https://streak-stats.demolab.com/?user=Krirox&theme=midnight-purple&hide_border=true&background=0d1117&stroke=6366f1&ring=c084fc&fire=ec4899&currStreakLabel=c084fc&sideLabels=8b5cf6&currStreakNum=a5b4fc&sideNums=a5b4fc&dates=6366f1" width="70%" />
 </a>
 
 <br/>
