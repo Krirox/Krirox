@@ -35,9 +35,10 @@
 ```js
 const krirox = {
   pronouns: "he/him",
-  location: "India 🇮🇳",
+  location: "Bangalore, India 🇮🇳",
   roles: [
     "Full-Stack Developer",
+    "AI/ML Student",
     "Cyber Security Enthusiast",
     "Ethical Hacker",
     "Open Source Contributor",
@@ -45,13 +46,15 @@ const krirox = {
   ],
   mission: "Building secure, scalable, and user-centric applications that matters!",
   current: {
-    building: ["MilestoneNest", "EliteFolks"],
+    building: ["MilestoneNest", "EliteFolks", "Trajectory IR"],
     learning: ["C++", "Go", "Cyber Security"],
-    exploring: "Cloud Native Systems"
+    exploring: "Cloud Native Systems",
+    writing: "Trajectory IR research paper"
   },
   askMeAbout: [
-    "MERN Stack", "JavaScript",
-    "Python", "Web Security","Bug Bounty"
+    "MERN Stack", "JavaScript", "Next.js",
+    "Python", "Go", "Web Security", "Bug Bounty",
+    "Trajectory IR"
   ],
   funFact: "I'm always curious about how things work behind the scenes!"
 };
@@ -126,6 +129,7 @@ const krirox = {
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
 </p>
 </details>
 
@@ -139,6 +143,11 @@ const krirox = {
 <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
 <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" />
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
 </p>
 </details>
 
@@ -150,6 +159,10 @@ const krirox = {
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white" />
 </p>
 </details>
 
@@ -162,6 +175,17 @@ const krirox = {
 <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+</details>
+
+<!-- AI -->
+<details open>
+<summary><b>🤖 AI</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/MediaPipe-00A3E0?style=for-the-badge&logoColor=white" />
 </p>
 </details>
 
@@ -331,9 +355,10 @@ const krirox = {
 </p>
 </td>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/Krirox/Email-sender">📧 Email Sender</a></h3>
-<p>Automated bulk email sending utility built with Python for high-throughput messaging.</p>
+<h3><a href="https://github.com/Coder-s-OG-s/Trajectory-IR">🛰️ Trajectory IR</a></h3>
+<p>Flight recorder for AI agent runs. Sealed plans, effect classes, and hash-checked .tir packages.</p>
 <p>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 </p>
 </td>
