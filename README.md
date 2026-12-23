@@ -1,168 +1,472 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:14120b,100:1c1814&height=168&section=header&text=Krishiv%20Agarwal&fontSize=48&fontColor=f4efe6&fontAlignY=34&desc=Krirox%20%C2%B7%20Bangalore%20%C2%B7%20AI%2FML&descAlignY=58&descSize=16" width="100%" alt="Krishiv Agarwal" />
+<!-- ANIMATED HEADER WAVE -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,10:161b22,30:1a1e2e,50:6366f1,70:8b5cf6,100:ec4899&height=220&section=header&text=&fontSize=0&animation=twinkling" />
 
-Agent records, shop software, and products with a camera or a voice in the loop.
-
-[email](mailto:agarwalkrishiv06@gmail.com) · [linkedin](https://www.linkedin.com/in/krishivag) · [github](https://github.com/Krirox) · [elitefolks](https://www.elitefolks.com/)
+<!-- GLITCH-STYLE NAME -->
+<a href="https://github.com/Krirox">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=40&duration=3000&pause=500&color=C084FC&center=true&vCenter=true&repeat=true&width=900&height=60&lines=KRIROX" alt="Krishivag" />
+</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/B.Tech_AI%2FML-Polaris_School_of_Technology-1c1814?style=flat-square&labelColor=14120b" alt="Polaris" />
-<img src="https://img.shields.io/badge/open_to-internships_%26_product_roles-c4a574?style=flat-square&labelColor=14120b" alt="Open to work" />
-<img src="https://img.shields.io/github/stars/Coder-s-OG-s/Trajectory-IR?style=flat-square&label=Trajectory%20IR&color=1c1814&labelColor=14120b" alt="Trajectory IR stars" />
-<img src="https://img.shields.io/github/stars/Krirox/anti-ai-slop-skills?style=flat-square&label=anti-ai-slop&color=1c1814&labelColor=14120b" alt="anti-ai-slop stars" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=818CF8&center=true&vCenter=true&repeat=true&width=750&height=30&lines=Full-Stack+Developer;Cyber+Security+Enthusiast;Ethical+Hacker;Open+Source+Contributor" alt="Typing SVG" />
+
+<br/>
+
+<!-- DIVIDER -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 </div>
 
-I am Krishiv Agarwal. I study artificial intelligence at Polaris School of Technology, Bangalore (B.Tech, 2025–2029), and I build the software around that study: a coding product students can talk to, counters that turn a messy shop message into a bill, and a camera try-on for a jewellery store.
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- ABOUT SECTION -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-The research thread is [Trajectory IR](https://github.com/Coder-s-OG-s/Trajectory-IR). It is a flight recorder for AI agents. I co-authored the paper with Siddharth Singh: *Trajectory IR: A Portable Record for Resuming Sealed Agent Plans*. I also land fixes on the Go client.
+<br/>
 
-Write to me if you want someone who has shipped a product and can also read a crash log.
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 `> Who am I`
+
+```js
+const krirox = {
+  pronouns: "he/him",
+  location: "India 🇮🇳",
+  roles: [
+    "Full-Stack Developer",
+    "Cyber Security Enthusiast",
+    "Ethical Hacker",
+    "Open Source Contributor",
+    "Aspiring Engineer"
+  ],
+  mission: "Building secure, scalable, and user-centric applications that matters!",
+  current: {
+    building: ["MilestoneNest", "EliteFolks"],
+    learning: ["C++", "Go", "Cyber Security"],
+    exploring: "Cloud Native Systems"
+  },
+  askMeAbout: [
+    "MERN Stack", "JavaScript",
+    "Python", "Web Security","Bug Bounty"
+  ],
+  funFact: "I'm always curious about how things work behind the scenes!"
+};
+```
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 `> focus --current`
+
+```yaml
+🔥 NOW:
+  project: EliteFolks
+  status: "www.elitefolks.com"
+  
+📡 LEARNING:
+  - Advanced React Patterns
+  - Node.js Backend Architecture
+  - Cybersecurity Best Practices
+  
+🚀 BUILDING:
+  - MilestoneNest Platform
+  - EliteFolks Community
+  - OSINT Tools
+  - Automated Email Utility
+  - Secure Web Applications
+  
+🧠 INTERESTS:
+  - Full-Stack Development
+  - Cyber Security & Ethical Hacking
+  - Agent Integration 
+  - Open Source Contribution
+  
+💬 ASK ME ABOUT:
+  - Web Development Basics
+  - Bug Bounty
+  - Getting Started with Python
+  - My Journey in Tech
+```
+
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- TECH STACK SECTION -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
 
 <div align="center">
 
-## Now
+## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="28"> `TECH ARSENAL`
+
+<br/>
+
+<!-- LANGUAGES -->
+<details open>
+<summary><b>⚡ Languages & Core</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
+</p>
+</details>
+
+<!-- FRAMEWORKS -->
+<details open>
+<summary><b>🏗️ Frameworks & Libraries</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+</p>
+</details>
+
+<!-- DATABASES -->
+<details open>
+<summary><b>🗄️ Databases</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+<img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+</details>
+
+<!-- TOOLS & DEVOPS -->
+<details open>
+<summary><b>🛠️ Tools & DevOps</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+</details>
+
+<!-- CYBER SECURITY -->
+<details open>
+<summary><b>🛡️ Cyber Security</b></summary>
+<br/>
+<p>
+<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+<img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=white" />
+</p>
+</details>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- GITHUB STATS SECTION -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> `GITHUB ANALYTICS`
+
+<br/>
+
+<!-- STATS - using reliable shields.io badges instead of rate-limited vercel apps -->
+<p>
+<img src="https://img.shields.io/badge/Total_Contributions-400+-c084fc?style=for-the-badge&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Repositories-50+-8b5cf6?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+<br/>
+
+<!-- STREAK STATS - using demolab (official reliable host) -->
+<a href="https://github.com/Krirox">
+  <img src="https://streak-stats.demolab.com/?user=Krirox&theme=midnight-purple&hide_border=true&background=0d1117&stroke=6366f1&ring=c084fc&fire=ec4899&currStreakLabel=c084fc&sideLabels=8b5cf6&currStreakNum=a5b4fc&sideNums=a5b4fc&dates=6366f1" width="70%" />
+</a>
+
+<br/>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- CURRENTLY WORKING ON -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+## 🔭 `WHAT I'M BUILDING`
+
+<br/>
 
 <table>
 <tr>
-<td width="33%" valign="top">
-
-**Research**
-
-Sealed agent plans, effect classes, and the `.tir` package. The paper is written. The library is Apache-2.0, Go first, Python in step with it.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🚀-MilestoneNest-6366f1?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>MilestoneNest</b><br/>
+<sub>Modern project management app with AI tracking</sub>
 </td>
-<td width="33%" valign="top">
-
-**Product**
-
-[EliteFolks](https://www.elitefolks.com/): voice tutor, in-browser IDE, mock interviews, and a 1v1 coding arena.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🎓-EliteFolks-ec4899?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>EliteFolks</b><br/>
+<sub>Building the future of developer community</sub>
 </td>
-<td width="33%" valign="top">
-
-**In the store**
-
-Virtual try-on at a jewellery counter. Billing for building-material shops. Both are private builds. I can walk through either.
-
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🛡️-Cyber_Security-8b5cf6?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>Security Lab</b><br/>
+<sub>Exploring network security and ethical hacking</sub>
 </td>
 </tr>
 </table>
 
 </div>
 
-## Research
-
-An agent that can deploy, charge, or send mail is a bad place to learn that "resume" means "try again." Trajectory IR keeps the plan the model already committed to, and a rule for tools that must not start twice.
-
-A run is an append-only log of typed nodes. The plan for a step, arguments filled in, is sealed before any tool that changes the world is allowed to run. If the process dies mid-call, resume replays that seal. It does not ask the model for a fresh plan of the same step. A non-idempotent call with no stored result stops and waits for a person. The log exports as a `.tir` zip that Go and Python are specified to hash the same way. An optional Ed25519 signature covers the package.
-
-It sits on top of durable engines such as Temporal, DBOS, and Restate. It does not replace them, and it is not another agent framework. The project is preparing a CNCF Sandbox application. That is not a membership.
-
-On the repository I have merged work on the client itself: reject a plan that cannot run before the `DECISION` seal, keep durable memos exact across a lost save, page node reads so a list does not pull the whole trajectory, and keep the OpenSSF Scorecard notes honest.
-
-The paper states that contract. It does not claim a conference or a journal, and it does not re-run the conformance suite. Siddhartha Singh leads the project. I am a contributor and a co-author, not a maintainer.
-
-[Repository](https://github.com/Coder-s-OG-s/Trajectory-IR) · [spec](https://github.com/Coder-s-OG-s/Trajectory-IR/blob/main/docs/MASTER_SPECIFICATION.md) · [v0.4.0](https://github.com/Coder-s-OG-s/Trajectory-IR) · [scorecard](https://scorecard.dev/viewer/?uri=github.com/Coder-s-OG-s/Trajectory-IR)
-
-## Selected work
-
-### Public
-
-**[EliteFolks](https://www.elitefolks.com/)** — coding school you can talk to.
-Voice tutor on the Gemini Live API, with the editor, console, and the lesson in context. Chat tutor beside it. Monaco in the browser, Python through Pyodide, plus other languages. XP, streaks, a skill radar, mock interviews, and a live 1v1 arena. Next.js 16, React 19, TypeScript, Tailwind, Appwrite, Cloudflare Turnstile. The data layer moved from Supabase to Appwrite. Keys stay on the server.
-
-**[anti-ai-slop](https://github.com/Krirox/anti-ai-slop-skills)** — a skill that refuses the average AI website.
-Ten-point rubric for generic UI: purple gradients, three identical cards, copy that could belong to any company. It picks an aesthetic and holds it. The profile you are reading is trying to pass that test.
-
-**[MilestoneNest](https://github.com/Krirox/MilestoneNest)** — goals broken into milestones, not a flat to-do list.
-React and Vite, Express, MongoDB, JWT, Socket.io, drag-and-drop boards, Recharts, Three.js, and Gemini summaries.
-
-**[OpenEnv data cleaning](https://github.com/Krirox/openenv-data-cleaning)** — an RL environment where the agent repairs a SQLite database with SQL.
-Dedup, email cleanup, and filling null salaries from department averages. Docker, FastAPI, OpenEnv.
-
-**[AvQuint](https://github.com/Krirox/AvQuint)** — a MERN task app with a dark mode.
-
-### On a counter, a phone, or a call
-
-These repos are private. The work is real.
-
-**Jewel-on** — virtual try-on for one jewellery store.
-Staff sign in for that store, photograph a piece, and the background comes off. The customer faces the camera, or holds up a hand, and the piece sits on the ear, neck, forehead, nose, finger, or wrist. The owner adds staff. A second store cannot see the first store's catalog. Expo, FastAPI on the shop PC, SQLite, MediaPipe, and background removal. Live view and the saved photo are the same canvas.
-
-**Yaad** — a spoken memory, searched against unclaimed family money.
-The caller can say a name, a village, and "do lakh." The ranker keeps the life policy and shows the near-misses it refused. If two records are close, it asks one question. Unknown families are refused. Python, FastAPI, speech in and speech out. Built for the Gnani challenge on a practice index and synthetic audio. No real phone numbers, PAN, or Aadhaar.
-
-**DeskBill** — the bill for a building-material counter.
-Hardware, wire, pipe, bath fittings, tiles, plywood, cement, steel. The person pastes a WhatsApp scrap, drops a PDF, or drops a photo of a list. The PC reads it, matches that shop's own list, and asks when the line is thin. A price in the message does not overwrite the shop rate. Go and TypeScript. Tesseract stays on that PC. It does not log into WhatsApp.
-
-**Shop systems** — Soni Jewellers (orders and stock, Next.js), AE Services (offline store work), BillVantage, and a hardware inventory desk. Freelance work for people who sell things across a counter.
-
-### Shorter builds
-
-| | |
-|---|---|
-| Swiggy Resonance | Campus demo for a Swiggy challenge at DTU Rohini. Students with the same taste and a free window get one suggested order. Each person is delivered separately. TypeScript. Private repo. |
-| InfoZenko | OSINT dashboard, 14 modules, for authorized research. React, FastAPI, PostgreSQL, Redis, JWT, rate limits. Private. |
-| Vera | magicpin challenge bot. Stateful replies on Gemini. It will not invent a metric the context does not contain. Private. |
-| [Datacom kudos](https://github.com/Krirox/datacom-kudos-portal) | Forage simulation. An internal kudos portal. |
-| [mera.health take-home](https://github.com/Krirox/mera-health-takehome) | Engineering exercise. Python. |
-
-## Stack
-
-Used in these projects. Not a wishlist.
+<br/>
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,py,go,html,css,react,nextjs,vite,tailwind,nodejs,express,fastapi,mongodb,postgres,sqlite,redis,firebase,docker,git,linux,vercel,threejs&theme=dark&perline=12" alt="Languages, web, data, and tools" />
-
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 </div>
 
-| | |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, Go, SQL, HTML, CSS |
-| Web | Next.js, React, Vite, Expo, Tailwind CSS, Monaco, Three.js, React Three Fiber, GSAP, Framer Motion, Recharts, Socket.io |
-| Services | Node.js, Express, FastAPI, Appwrite, MongoDB, PostgreSQL, SQLite, Redis, Firebase, JWT |
-| Models and media | Gemini Live and Gemini text, Claude, Groq, MediaPipe, background removal, Pyodide, speech recognition and synthesis, Tesseract on the billing PC |
-| Agent work | Sealed decisions, six effect classes, `.tir` packages, the Go SDK, the Python port, conformance tests, MCP status tools |
-| Shipping | Docker, Vercel, GitHub Actions, Cloudflare Turnstile, Sentry, PostHog, Upstash, Stripe, pytest, Vitest |
-
-Coursework beside that: data structures, and Java at a beginner level. I do not ship Java.
-
-## What I want to be hired for
-
-- Agent infrastructure. Crash recovery, effect types, audit logs, Go or Python.
-- Product engineering. Next.js or FastAPI, from a blank repo to something a stranger can use.
-- Applied vision and voice. Try-on, speech in, a careful answer out.
-- Internships. I am in the degree now. I can start, and I can show the repos.
-
-If a role is "make the dashboard purple," send it to someone else. [The skill](https://github.com/Krirox/anti-ai-slop-skills) is public for a reason.
-
-## School
-
-**Polaris School of Technology**, Bangalore. B.Tech in Artificial Intelligence and Machine Learning, 2025–2029.
-
-Independent work alongside it: the jewellery and hardware systems above, hiring exercises, and the Trajectory IR paper.
-
-<div align="center">
-
-## GitHub
-
-<a href="https://github.com/Krirox">
-<img src="https://streak-stats.demolab.com/?user=Krirox&theme=dark&hide_border=true&background=14120b&stroke=3a342c&ring=c4a574&fire=c4a574&currStreakLabel=f4efe6&sideLabels=a39886&currStreakNum=f4efe6&sideNums=f4efe6&dates=8a8172" alt="GitHub streak" width="70%" />
-</a>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- PINNED REPOS -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krirox&layout=compact&hide_border=true&bg_color=14120b&title_color=f4efe6&text_color=c9c2b2&langs_count=8" alt="Top languages" />
+<div align="center">
+
+## 🏅 `OPEN SOURCE JOURNEY`
+
+<br/>
+
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🚀-Contributor-6366f1?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>Open Source</b><br/>
+<sub>Actively contributing to projects on GitHub</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🏆-Learning-ec4899?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>Skills Growth</b><br/>
+<sub>Mastering Front-end and Back-end development</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/🛡️-Security-8b5cf6?style=for-the-badge&labelColor=0d1117" /><br/><br/>
+<b>Cyber Security</b><br/>
+<sub>Practicing ethical hacking and secure development</sub>
+</td>
+</tr>
+</table>
 
 </div>
 
-## Reach me
+<br/>
 
-**Krishiv Agarwal** · Bangalore
-[agarwalkrishiv06@gmail.com](mailto:agarwalkrishiv06@gmail.com) · [linkedin.com/in/krishivag](https://www.linkedin.com/in/krishivag) · [github.com/Krirox](https://github.com/Krirox)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
 
-Best note is a specific one: a repo, a role, or a bug you want read. I answer those.
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- PINNED REPOS -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+## 📌 `FEATURED PROJECTS`
+
+<br/>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Krirox/EliteFolks">🎓 EliteFolks</a></h3>
+<p>Building the next generation developer community with collaborative learning and real-world projects.</p>
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Krirox/MilestoneNest">🏆 MilestoneNest</a></h3>
+<p>Premium project management app with AI-powered task tracking and real-time collaboration.</p>
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+</p>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Krirox/Email-sender">📧 Email Sender</a></h3>
+<p>Automated bulk email sending utility built with Python for high-throughput messaging.</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+</p>
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- SNAKE ANIMATION -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+## 📊 `LANGUAGES & ACTIVITY`
+
+<br/>
+
+<!-- Language breakdown using reliable shields.io -->
+<table>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/JavaScript-Expert-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/TypeScript-Advanced-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Python-Advanced-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/React-Learning-61DAFB?style=for-the-badge&logo=react&logoColor=black&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Bootstrap-Advanced-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Tailwind_CSS-Expert-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/Next.js-Learning-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐</sub>
+</td>
+<td align="center" width="25%">
+<img src="https://img.shields.io/badge/CSS-Expert-1572B6?style=for-the-badge&logo=css3&logoColor=white&labelColor=0d1117" /><br/>
+<sub>⭐⭐⭐⭐⭐</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Metrics using reliable sources -->
+<p>
+<img src="https://img.shields.io/badge/Last_Active-March_2026-8b5cf6?style=for-the-badge&labelColor=0d1117" />
+</p>
+
+</div>
+
+<br/>
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- CONNECT SECTION -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<br/>
+
+<div align="center">
+
+## 🌐 `LET'S CONNECT`
+
+<br/>
+
+<a href="mailto:agarwalkrishiv06@gmail.com">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/Krirox" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://x.com" target="_blank">
+<img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<!-- QUOTE -->
+<br/>
+
+> *"The only way to do great work is to love what you do."* — **Steve Jobs**
+
+</div>
+
+<br/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!-- FOOTER -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,30:8b5cf6,60:6366f1,100:0d1117&height=120&section=footer&animation=twinkling" width="100%" />
+
+<br/>
+
+<b>⚡ "Building the future, one commit at a time." ⚡</b>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Made_with-❤️_&_☕-ec4899?style=flat-square&labelColor=0d1117" />
+
+</div>
